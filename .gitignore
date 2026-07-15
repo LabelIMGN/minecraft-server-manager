@@ -1,0 +1,28 @@
+# Build directories
+build/
+out/
+
+# CMake
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+compile_commands.json
+
+# Qt
+*.moc
+moc_*.cpp
+moc_*.h
+qrc_*.cpp
+ui_*.h
+*.qmake.stash
+
+# Windows deployment output (windeployqt folder), if you build it into the repo dir
+deploy/
+
+# Editor
+.vscode/
+.cache/          # clangd's index cache, if you didn't put it elsewhere
+
+# OS
+.DS_Store
+Thumbs.db
