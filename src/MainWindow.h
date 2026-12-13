@@ -15,6 +15,9 @@ class MainWindow : public QMainWindow
     ~MainWindow();
 
   private:
+    void build_menu_bar();
+    void change_language(const QString &code);
+
     // Each panel is built in its own function to keep the constructor short
     QWidget *build_server_panel();
     QWidget *build_user_panel();
