@@ -1,6 +1,6 @@
 # Minecraft Server Admin
 
-Internal Qt6/C++ tool for medialab admins to start the Minecraft server
+Internal Qt6/C++ tool for admins to start a Minecraft server
 and manage users via RCON, without needing terminal access.
 
 [!IMPORTANT]

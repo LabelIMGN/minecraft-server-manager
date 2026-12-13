@@ -3,16 +3,16 @@
 #include <QPushButton>
 #include <QVBoxLayout>
 #include <QWidget>
+#include <QMainWindow>
 
 int main(int argc, char *argv[])
 {
-    QApplication app(argc, argv);
+  QApplication a(argc, argv);
 
-    QWidget window;
-    QPushButton btn_main;
-    window.setWindowTitle("Minecraft Server Manager");
-    window.resize(300, 150);
-    window.show();
+  QWidget window;
+  window.setWindowTitle("Minecraft Server Manager");
+  window.resize(300, 150);
+  window.show();
 
-    return app.exec();
+  return a.exec();
 }
